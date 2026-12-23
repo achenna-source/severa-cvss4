@@ -1,4 +1,4 @@
-# Knowing When Not to Score: Automated CVSS v4.0 Vector Assignment with Risk-Controlled Abstention
+# Knowing When Not to Score: Applying the CVSS v4.0 Standard with Exact Decoding and Risk-Controlled Abstention
 
 Code, data and predictions of SEVERA, the method of the paper.
 
@@ -21,6 +21,7 @@ Given what is known when a CVE record is published (the description, the CNA's C
 | `data/splits.jsonl.gz` | Frozen benchmark: 48,256 CVEs with a CNA-published CVSS v4.0 vector, temporal splits, inputs and labels |
 | `data/deploy.jsonl.gz` | Deployment population: 46,443 CVEs published Jul to Nov 2026 without any v4.0 vector |
 | `data/cvss4_score_table.json.gz` | Score, severity and MacroVector of all 104,976 base vectors |
+| `data/published_v40.csv.gz` | Published CVSS v4.0 vector of the 48,256 benchmark CVEs (undefined metrics omitted) and the value of the NVD field `baseScore` |
 | `data/SHA256SUMS_uncompressed.txt` | Digests of the uncompressed published data files |
 | `code/` | Data collection, splits, knowledge base, inference engine, abstention, analyses, tables, figures |
 | `kaggle/` | Training and prompting scripts run on Kaggle |
@@ -45,7 +46,10 @@ python revision_analyses.py --npz_dir ../kaggle_out/qwen7_s1/qwen7_s1 --name qwe
 python deploy.py --npz_dir ../kaggle_out/deberta/deberta_s1 --name deberta_s1
 python eval_b4.py --b4 ../kaggle_out/b4/b4/b4_predictions.jsonl --systems tfidf=results/tfidf_FINAL_arrays.npz deberta_s1=results/deberta_s1_FINAL_arrays.npz qwen7_s1=results/qwen7_s1_FINAL_arrays.npz --out results/b4_comparison.json
 python make_tables.py
+python standard_in_use.py                                 # Section 3.1 and Table 1
 ```
+
+`standard_in_use.py` measures how the standard is applied in public records: sensitivity of the score to one metric, published `baseScore` against the recomputed CVSS-B score, and rounding of the `cvss` library. The comparison with FIRST's validation set needs `reference-scores.txt` from `FIRSTdotorg/cvss-resources` (`vectorFiles/`), passed with `--reference`. The output of the full run is in `results/standard_in_use.json`.
 
 Other seeds are run the same way with their `kaggle_out` folders.
 

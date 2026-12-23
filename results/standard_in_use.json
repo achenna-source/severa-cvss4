@@ -1,0 +1,69 @@
+{
+ "sensitivity": {
+  "vectors": 104976,
+  "scores": 63,
+  "macrovectors": 36,
+  "pairs": 1102248,
+  "band_change_pct": 25.8,
+  "largest_change": 8.7,
+  "band_change_pct_per_metric": {
+   "AV": 35.7,
+   "AC": 18.3,
+   "AT": 18.3,
+   "PR": 21.0,
+   "UI": 21.0,
+   "VC": 37.4,
+   "VI": 37.4,
+   "VA": 29.2,
+   "SC": 17.6,
+   "SI": 17.6,
+   "SA": 17.6
+  }
+ },
+ "published_scores": {
+  "groups": {
+   "VulDB": {
+    "records": 14217,
+    "exploit_maturity_set": 9458,
+    "score_differs": 9455,
+    "band_differs": 5341
+   },
+   "All": {
+    "records": 48256,
+    "exploit_maturity_set": 11142,
+    "score_differs": 11089,
+    "band_differs": 6460
+   },
+   "Other": {
+    "records": 15912,
+    "exploit_maturity_set": 841,
+    "score_differs": 795,
+    "band_differs": 536
+   },
+   "GitHub": {
+    "records": 5928,
+    "exploit_maturity_set": 840,
+    "score_differs": 834,
+    "band_differs": 580
+   },
+   "VulnCheck": {
+    "records": 12199,
+    "exploit_maturity_set": 3,
+    "score_differs": 5,
+    "band_differs": 3
+   }
+  },
+  "explanation": {
+   "equal_to_full_vector_score": 11063,
+   "equal_to_library_rounding_only": 26
+  },
+  "median_drop": 2.5,
+  "smallest_drop": 0.4
+ },
+ "rounding": {
+  "base_space_scores_changed": 522,
+  "reference_base_vectors": 10000,
+  "library_differs": 46,
+  "first_rounding_differs": 0
+ }
+}
