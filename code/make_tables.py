@@ -131,10 +131,6 @@ eg = ab["0.1"]["test_global_bonf"]
 F["ABST_GLOBAL_GITHUB_RISK"] = pct(eg["GitHub"]["risk"]); F["ABST_GLOBAL_OTHER_RISK"] = pct(eg["Other"]["risk"])
 F["ABST_GLOBAL_RISK"] = pct(eg["risk"]); F["ABST_GLOBAL_COV"] = pct(eg["coverage"])
 F["AURC"] = f"{J[prim]['aurc']['test']:.3f}"
-ex = J[prim]["explain"]["test"]["abstained_a010"]
-tot = sum(ex.values())
-top = sorted(ex.items(), key=lambda kv: -kv[1])[:3]
-F["EXPLAIN_TOP"] = ", ".join(f"{k} ({pct(v / tot, 0)}%)" for k, v in top)
 json.dump(F, open(os.path.join(ROOT, "manuscript", "fills_results.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 for k, v in F.items():
     print(k, "=", v if "\n" not in str(v) else "\n" + v)
@@ -252,6 +248,8 @@ if os.path.exists(rv_path):
     F["NOCUE_SEV_MAE"] = f"{la['SEVERA_mae_without_cue']:.2f}"; F["NOCUE_BASE_MAE"] = f"{la['base_mae_without_cue']:.2f}"
     ev = rv["explain_validation"]
     F["EXPL_HIT"] = pct(ev["flagged_metric_wrong_given_any_wrong"]); F["EXPL_CHANCE"] = pct(ev["chance_rate"])
+    fm = ev["flagged_metric_counts"]  # metric flagged for each abstention under the per-group thresholds, alpha = 0.10
+    F["EXPLAIN_TOP"] = ", ".join(f"{k} ({pct(v / sum(fm.values()), 0)}%)" for k, v in sorted(fm.items(), key=lambda kv: -kv[1])[:3])
     mx = rv["mondrian_prov_x_v31"]["0.1"]
     F["PXV_COV_010"] = pct(mx["coverage"]); F["PXV_RISK_010"] = pct(mx["risk"])
     F["PXV_OTHER_V31_COV"] = pct(mx["Other|v31"]["coverage"]) if "Other|v31" in mx else "–"

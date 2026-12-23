@@ -151,6 +151,7 @@ def main():
     flagged_wrong = wrong_metric[np.arange(len(top)), top]
     res["explain_validation"] = {
         "abstained": int(abst.sum()),
+        "flagged_metric_counts": {NAMES[j]: int((top[abst] == j).sum()) for j in range(len(NAMES))},
         "abstained_with_any_wrong_metric": int((abst & wrong_metric.any(1)).sum()),
         "flagged_metric_wrong_given_any_wrong": float(flagged_wrong[abst & wrong_metric.any(1)].mean()),
         "chance_rate": float((wrong_metric[abst & wrong_metric.any(1)].sum(1) / 11).mean()),

@@ -786,6 +786,19 @@
  },
  "explain_validation": {
   "abstained": 7247,
+  "flagged_metric_counts": {
+   "AV": 366,
+   "AC": 98,
+   "AT": 1169,
+   "PR": 341,
+   "UI": 128,
+   "VC": 1825,
+   "VI": 1733,
+   "VA": 1057,
+   "SC": 295,
+   "SI": 120,
+   "SA": 115
+  },
   "abstained_with_any_wrong_metric": 6190,
   "flagged_metric_wrong_given_any_wrong": 0.5318255250403877,
   "chance_rate": 0.27879277426934934,

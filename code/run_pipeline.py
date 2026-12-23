@@ -190,6 +190,7 @@ def main():
         # explanation facility: metric whose uncertainty moves most band probability
         X = eng.explain(stacked["full"][s])
         top = X.argmax(1)
+        # single global threshold; the counts under the per-group thresholds of the paper are in revision_analyses.py
         thr = res["abstention"]["0.1"]["thr_global_bonf"]
         abst = pred[s][1] < thr
         res.setdefault("explain", {})[s] = {
