@@ -83,3 +83,14 @@ Monthly share of records with Exploit Maturity set, per provenance group; share 
 
 ### Stopping rule
 If H2 or H3 is not supported, the result is reported to the author as such and the angle of the article is reconsidered before any writing.
+
+## Second addendum of 2026-12-24: scoring conventions (written before the analyses it describes)
+
+Status. RQ3 supported H3 to the letter (DeBERTa-v3, overall transfer loss 20.4 points), but the loss falls to 2.7 points without VulDB. The author therefore chose to centre the study on scoring conventions. What had been seen before this addendum: for CWE-79, CWE-89, CWE-22 and CWE-78, the share of records with VC, VI and VA all Low and the median band per source; for CWE-89, the bands per source (VulDB rates none of its 608 records High or Critical, the three other groups 87% to 95%). These four weaknesses are excluded from the confirmatory test H4. For the controls below, only the number of available records had been counted, not their scores.
+
+Outcome: the recomputed CVSS-B band is High or Critical. Difference: rate of the other sources minus rate of VulDB, in points, standardised to the VulDB records of the strata in which both sides have at least one record (H5, H6) or at least 20 records per weakness on each side (H4). Weakness: first CWE of the CNA. Context (`code/extract_context.py`): vendor and product named by the CNA; SSVC decision points published by CISA (technical impact, automatable, exploitation); CVSS v3.1 vector that the NVD assigned itself.
+
+- **H4, same weakness and same CISA assessment.** Strata: weakness x technical impact x automatable, over all weaknesses except the four above. Supported if the difference is at least 20 points and its interval (bootstrap clustered by publication day, 2,000 resamples) excludes zero. Reported per weakness as well.
+- **H5, same product.** Strata: vendor and product. Supported if the difference is at least 10 points and its interval (bootstrap over products) excludes zero. Sensitivity: product and weakness.
+- **H6, same second opinion.** Strata: v3.1 vector assigned by the NVD. Supported if the difference is at least 10 points and its interval (clustered by publication day) excludes zero. Sensitivity: NVD vector and weakness.
+- **H7, beyond VulDB.** For every CNA with at least 100 records, VulDB excluded: observed rate minus the rate expected from the other CNAs in the same weakness x technical impact x automatable strata. Supported if the standard deviation of these shifts, after subtraction of the variance expected under permutation of CNA labels inside strata (1,000 permutations), is at least 5 points with p < 0.05. If H7 fails, the finding concerns one CNA and the article must say so.
