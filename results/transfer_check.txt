@@ -1,0 +1,8 @@
+graine 1 perte 4 sources 21.5 | sans VulDB 3.9
+graine 2 perte 4 sources 19.4 | sans VulDB 2.1
+graine 3 perte 4 sources 20.3 | sans VulDB 2.1
+tous {'VulDB': (14217, 'v4 LLL 57%', 'v3.1 LLL 57%', 'bande mediane 2'), 'VulnCheck': (12199, 'v4 LLL 1%', 'v3.1 LLL 1%', 'bande mediane 3'), 'GitHub': (5928, 'v4 LLL 2%', '-', 'bande mediane 3'), 'Other': (15912, 'v4 LLL 3%', 'v3.1 LLL 2%', 'bande mediane 3')}
+CWE-79 {'VulDB': (1647, 'v4 LLL 0%', 'v3.1 LLL 0%', 'bande mediane 2'), 'VulnCheck': (1202, 'v4 LLL 0%', 'v3.1 LLL 0%', 'bande mediane 2'), 'GitHub': (563, 'v4 LLL 2%', '-', 'bande mediane 2'), 'Other': (1369, 'v4 LLL 6%', 'v3.1 LLL 10%', 'bande mediane 2')}
+CWE-89 {'VulDB': (608, 'v4 LLL 100%', 'v3.1 LLL 100%', 'bande mediane 2'), 'VulnCheck': (670, 'v4 LLL 0%', 'v3.1 LLL 0%', 'bande mediane 3'), 'GitHub': (231, 'v4 LLL 2%', '-', 'bande mediane 3'), 'Other': (608, 'v4 LLL 2%', 'v3.1 LLL 1%', 'bande mediane 3')}
+CWE-22 {'VulDB': (528, 'v4 LLL 48%', 'v3.1 LLL 48%', 'bande mediane 2'), 'VulnCheck': (599, 'v4 LLL 1%', 'v3.1 LLL 1%', 'bande mediane 3'), 'GitHub': (325, 'v4 LLL 2%', '-', 'bande mediane 3'), 'Other': (452, 'v4 LLL 2%', 'v3.1 LLL 0%', 'bande mediane 3')}
+CWE-78 {'VulDB': (35, 'v4 LLL 100%', 'v3.1 LLL 100%', 'bande mediane 2'), 'VulnCheck': (456, 'v4 LLL 0%', 'v3.1 LLL 0%', 'bande mediane 3'), 'GitHub': (137, 'v4 LLL 4%', '-', 'bande mediane 3'), 'Other': (508, 'v4 LLL 2%', 'v3.1 LLL 1%', 'bande mediane 3')}
