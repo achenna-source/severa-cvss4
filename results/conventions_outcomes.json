@@ -1,0 +1,146 @@
+{
+ "H4|High or Critical": {
+  "strata": 118,
+  "vuldb": 6221,
+  "others": 12501,
+  "rate_vuldb": 26.0,
+  "rate_others": 53.7,
+  "difference": 27.8,
+  "ci": [
+   24.2,
+   30.9
+  ]
+ },
+ "H5|High or Critical": {
+  "strata": 286,
+  "vuldb": 1185,
+  "others": 1333,
+  "rate_vuldb": 4.9,
+  "rate_others": 61.1,
+  "difference": 56.2,
+  "ci": [
+   46.2,
+   65.5
+  ]
+ },
+ "H6|High or Critical": {
+  "strata": 121,
+  "vuldb": 6935,
+  "others": 9061,
+  "rate_vuldb": 4.9,
+  "rate_others": 68.7,
+  "difference": 63.8,
+  "ci": [
+   61.6,
+   66.0
+  ]
+ },
+ "H4|any High impact": {
+  "strata": 118,
+  "vuldb": 6221,
+  "others": 12501,
+  "rate_vuldb": 26.4,
+  "rate_others": 67.0,
+  "difference": 40.5,
+  "ci": [
+   37.0,
+   43.7
+  ]
+ },
+ "H5|any High impact": {
+  "strata": 286,
+  "vuldb": 1185,
+  "others": 1333,
+  "rate_vuldb": 4.9,
+  "rate_others": 67.0,
+  "difference": 62.1,
+  "ci": [
+   51.3,
+   72.8
+  ]
+ },
+ "H6|any High impact": {
+  "strata": 121,
+  "vuldb": 6935,
+  "others": 9061,
+  "rate_vuldb": 5.1,
+  "rate_others": 74.3,
+  "difference": 69.2,
+  "ci": [
+   67.2,
+   71.3
+  ]
+ },
+ "H4|score of at least 6.5": {
+  "strata": 118,
+  "vuldb": 6221,
+  "others": 12501,
+  "rate_vuldb": 46.7,
+  "rate_others": 67.6,
+  "difference": 20.9,
+  "ci": [
+   18.2,
+   24.2
+  ]
+ },
+ "H5|score of at least 6.5": {
+  "strata": 286,
+  "vuldb": 1185,
+  "others": 1333,
+  "rate_vuldb": 31.3,
+  "rate_others": 70.0,
+  "difference": 38.7,
+  "ci": [
+   29.9,
+   49.1
+  ]
+ },
+ "H6|score of at least 6.5": {
+  "strata": 121,
+  "vuldb": 6935,
+  "others": 9061,
+  "rate_vuldb": 38.3,
+  "rate_others": 76.0,
+  "difference": 37.6,
+  "ci": [
+   35.4,
+   40.0
+  ]
+ },
+ "H4|score (points x 100)": {
+  "strata": 118,
+  "vuldb": 6221,
+  "others": 12501,
+  "rate_vuldb": 639.1,
+  "rate_others": 697.3,
+  "difference": 58.2,
+  "ci": [
+   46.6,
+   69.9
+  ]
+ },
+ "H5|score (points x 100)": {
+  "strata": 286,
+  "vuldb": 1185,
+  "others": 1333,
+  "rate_vuldb": 574.7,
+  "rate_others": 737.4,
+  "difference": 162.7,
+  "ci": [
+   128.7,
+   195.7
+  ]
+ },
+ "H6|score (points x 100)": {
+  "strata": 121,
+  "vuldb": 6935,
+  "others": 9061,
+  "rate_vuldb": 590.9,
+  "rate_others": 769.6,
+  "difference": 178.8,
+  "ci": [
+   170.4,
+   186.9
+  ]
+ }
+}

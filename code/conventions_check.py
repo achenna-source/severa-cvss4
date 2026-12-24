@@ -1,10 +1,10 @@
 """Independent recomputation of H4, H5 and H6 (plain loops), and paired v3.1 comparison: same CVE rated by its CNA and by the NVD (post hoc)."""
 import collections, json, os, random
 from cvss import CVSS3
-from common import ROOT
+from common import ROOT, weakness
 P = lambda *a: os.path.join(ROOT, *a); S = {r[0]: r[1] for r in json.load(open(P("data", "cvss4_score_table.json")))["rows"]}
 X = {d["id"]: d for d in map(json.loads, open(P("data", "context.jsonl"), encoding="utf-8"))}; R = [json.loads(l) for l in open(P("data", "splits.jsonl"), encoding="utf-8")]
-vd = lambda r: r["cna"] == "cna@vuldb.com"; hi = lambda r: S[r["label_vector"]] >= 7; w = lambda r: (r["cwe_input"] or [None])[0]; nvd = lambda r: X[r["id"]]["v31_other"].get("nvd@nist.gov")
+vd = lambda r: r["cna"] == "cna@vuldb.com"; hi = lambda r: S[r["label_vector"]] >= 7; w = lambda r: weakness(r["cwe_input"]); SEEN = {"CWE-79", "CWE-89", "CWE-22", "CWE-78"}; M = [r for r in R if not SEEN & set(r["cwe_input"] or [])]; nvd = lambda r: X[r["id"]]["v31_other"].get("nvd@nist.gov")
 def diff(rows, key):
     a, b = collections.defaultdict(list), collections.defaultdict(list)
     for r in rows:
@@ -12,9 +12,9 @@ def diff(rows, key):
         if k: (a if vd(r) else b)[k].append(hi(r))
     K = [k for k in a if k in b]; n = sum(len(a[k]) for k in K)
     return round(100 * sum(len(a[k]) * (sum(b[k]) / len(b[k]) - sum(a[k]) / len(a[k])) for k in K) / n, 1), len(K), n
-ca, cb = (collections.Counter(w(r) for r in R if vd(r) == q) for q in (True, False)); ok = {k for k in ca if k and ca[k] >= 20 and cb[k] >= 20} - {"CWE-79", "CWE-89", "CWE-22", "CWE-78"}
+ca, cb = (collections.Counter(w(r) for r in M if vd(r) == q) for q in (True, False)); ok = {k for k in ca if k and ca[k] >= 20 and cb[k] >= 20}
 s = lambda r: X[r["id"]]["ssvc"]
-print("H4", diff([r for r in R if w(r) in ok], lambda r: (w(r), s(r)["technicalImpact"], s(r)["automatable"]) if "technicalImpact" in s(r) and "automatable" in s(r) else None))
+print("H4", diff([r for r in M if w(r) in ok], lambda r: (w(r), s(r)["technicalImpact"], s(r)["automatable"]) if "technicalImpact" in s(r) and "automatable" in s(r) else None))
 def prod(r):
     for v, p in X[r["id"]]["affected"]:
         if p and p not in ("n/a", "unknown"): return v, p

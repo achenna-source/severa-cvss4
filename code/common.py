@@ -122,3 +122,24 @@ def evaluate(Y, P, table):
     out["mean_metric_acc"] = float(np.mean([out[f"acc_{m}"] for m in NAMES]))
     out["mean_metric_f1"] = float(np.mean([out[f"f1_{m}"] for m in NAMES]))
     return out
+
+
+_H = None
+_LEVEL = {"Variant": 0, "Base": 1, "Compound": 1, "Class": 2, "Pillar": 3}
+
+
+def weakness(cwes):
+    """Most specific CWE of a record: drop every CWE that is an ancestor of another listed one (CWE 5.1, research view), then take the lowest abstraction level, then the listed order."""
+    global _H
+    if _H is None:
+        _H = json.load(open(os.path.join(ROOT, "data", "cwe_hierarchy.json")))
+    def up(c, seen):
+        for p in _H.get(c, [None, []])[1]:
+            if p not in seen:
+                seen.add(p); up(p, seen)
+        return seen
+    cwes = list(cwes or [])
+    if not cwes:
+        return None
+    anc = set().union(*(up(c, set()) for c in cwes)); left = [c for c in cwes if c not in anc] or cwes
+    return min(left, key=lambda c: (_LEVEL.get(_H.get(c, ["Class"])[0], 2), left.index(c)))

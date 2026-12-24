@@ -1,50 +1,110 @@
 {
  "H4": {
-  "strata": 90,
-  "vuldb": 10548,
-  "others": 7353,
-  "rate_vuldb": 17.5,
-  "rate_others": 51.1,
-  "difference": 33.6,
+  "strata": 118,
+  "vuldb": 6221,
+  "others": 12501,
+  "rate_vuldb": 26.0,
+  "rate_others": 53.7,
+  "difference": 27.8,
   "ci": [
-   26.7,
-   40.3
+   24.2,
+   30.9
   ]
  },
  "H4 weakness only": {
-  "strata": 32,
-  "vuldb": 10584,
-  "others": 8798,
-  "rate_vuldb": 17.5,
-  "rate_others": 64.0,
-  "difference": 46.5,
+  "strata": 40,
+  "vuldb": 6240,
+  "others": 13895,
+  "rate_vuldb": 26.0,
+  "rate_others": 66.9,
+  "difference": 40.9,
   "ci": [
-   40.4,
-   52.1
+   37.5,
+   44.6
   ]
  },
  "H4 with exploitation": {
-  "strata": 155,
-  "vuldb": 9458,
-  "others": 6892,
-  "rate_vuldb": 18.3,
-  "rate_others": 51.8,
-  "difference": 33.5,
+  "strata": 202,
+  "vuldb": 5809,
+  "others": 11350,
+  "rate_vuldb": 27.5,
+  "rate_others": 58.9,
+  "difference": 31.4,
   "ci": [
-   21.4,
-   50.2
+   27.2,
+   36.2
   ]
  },
- "H4 the four weaknesses seen before": {
-  "strata": 15,
-  "vuldb": 2811,
-  "others": 6806,
-  "rate_vuldb": 0.3,
-  "rate_others": 32.3,
-  "difference": 32.0,
+ "H4 with quarter": {
+  "strata": 568,
+  "vuldb": 5694,
+  "others": 9469,
+  "rate_vuldb": 27.3,
+  "rate_others": 54.5,
+  "difference": 27.2,
   "ci": [
-   28.9,
-   34.9
+   22.4,
+   29.4
+  ]
+ },
+ "H4 with half-year": {
+  "strata": 369,
+  "vuldb": 5918,
+  "others": 10419,
+  "rate_vuldb": 26.9,
+  "rate_others": 54.7,
+  "difference": 27.8,
+  "ci": [
+   23.2,
+   30.3
+  ]
+ },
+ "H4 same list of weaknesses": {
+  "strata": 229,
+  "vuldb": 3003,
+  "others": 8526,
+  "rate_vuldb": 23.4,
+  "rate_others": 54.6,
+  "difference": 31.2,
+  "ci": [
+   25.5,
+   39.6
+  ]
+ },
+ "H4 one weakness listed": {
+  "strata": 65,
+  "vuldb": 1287,
+  "others": 5344,
+  "rate_vuldb": 13.1,
+  "rate_others": 48.1,
+  "difference": 35.1,
+  "ci": [
+   30.2,
+   39.8
+  ]
+ },
+ "H4 all weaknesses": {
+  "strata": 134,
+  "vuldb": 13311,
+  "others": 19762,
+  "rate_vuldb": 13.8,
+  "rate_others": 59.2,
+  "difference": 45.3,
+  "ci": [
+   43.0,
+   47.4
+  ]
+ },
+ "H4 records listing a weakness seen before": {
+  "strata": 18,
+  "vuldb": 7092,
+  "others": 7202,
+  "rate_vuldb": 3.2,
+  "rate_others": 63.8,
+  "difference": 60.6,
+  "ci": [
+   57.7,
+   63.3
   ]
  },
  "H5": {
@@ -55,20 +115,32 @@
   "rate_others": 61.1,
   "difference": 56.2,
   "ci": [
-   46.5,
-   66.2
+   46.3,
+   66.0
   ]
  },
  "H5 with weakness": {
-  "strata": 67,
-  "vuldb": 156,
-  "others": 185,
-  "rate_vuldb": 1.9,
-  "rate_others": 36.4,
-  "difference": 34.5,
+  "strata": 109,
+  "vuldb": 218,
+  "others": 278,
+  "rate_vuldb": 3.2,
+  "rate_others": 47.4,
+  "difference": 44.2,
   "ci": [
-   16.7,
-   62.2
+   26.1,
+   66.6
+  ]
+ },
+ "H5 with half-year": {
+  "strata": 187,
+  "vuldb": 568,
+  "others": 788,
+  "rate_vuldb": 2.5,
+  "rate_others": 54.3,
+  "difference": 51.8,
+  "ci": [
+   37.5,
+   65.5
   ]
  },
  "H6": {
@@ -84,340 +156,448 @@
   ]
  },
  "H6 with weakness": {
-  "strata": 229,
-  "vuldb": 6255,
-  "others": 3897,
-  "rate_vuldb": 4.8,
-  "rate_others": 77.2,
-  "difference": 72.4,
+  "strata": 282,
+  "vuldb": 6541,
+  "others": 4314,
+  "rate_vuldb": 5.1,
+  "rate_others": 73.1,
+  "difference": 68.0,
   "ci": [
-   67.4,
-   75.4
+   65.3,
+   71.3
+  ]
+ },
+ "H6 with quarter": {
+  "strata": 303,
+  "vuldb": 6726,
+  "others": 6473,
+  "rate_vuldb": 4.9,
+  "rate_others": 70.6,
+  "difference": 65.7,
+  "ci": [
+   63.7,
+   68.7
+  ]
+ },
+ "H6 until 2025": {
+  "strata": 99,
+  "vuldb": 6003,
+  "others": 3638,
+  "rate_vuldb": 5.3,
+  "rate_others": 69.1,
+  "difference": 63.8,
+  "ci": [
+   61.3,
+   66.7
+  ]
+ },
+ "H6 in 2026": {
+  "strata": 58,
+  "vuldb": 916,
+  "others": 4699,
+  "rate_vuldb": 2.2,
+  "rate_others": 67.2,
+  "difference": 65.0,
+  "ci": [
+   62.0,
+   68.4
   ]
  },
  "per_weakness": {
-  "CWE-74": {
+  "CWE-89": {
    "strata": 4,
-   "vuldb": 4393,
-   "others": 84,
-   "rate_vuldb": 2.6,
-   "rate_others": 46.3,
-   "difference": 43.6,
+   "vuldb": 4340,
+   "others": 1524,
+   "rate_vuldb": 0.0,
+   "rate_others": 86.4,
+   "difference": 86.4,
    "ci": [
-    27.7,
-    56.9
-   ]
-  },
-  "CWE-119": {
-   "strata": 4,
-   "vuldb": 1895,
-   "others": 75,
-   "rate_vuldb": 64.6,
-   "rate_others": 70.1,
-   "difference": 5.5,
-   "ci": [
-    -6.4,
-    15.5
+    83.4,
+    89.0
    ]
   },
   "CWE-79": {
    "strata": 4,
-   "vuldb": 1642,
-   "others": 3126,
+   "vuldb": 1650,
+   "others": 3150,
    "rate_vuldb": 0.0,
    "rate_others": 7.1,
    "difference": 7.1,
    "ci": [
-    6.0,
-    8.6
+    5.8,
+    8.2
+   ]
+  },
+  "CWE-121": {
+   "strata": 4,
+   "vuldb": 796,
+   "others": 521,
+   "rate_vuldb": 88.1,
+   "rate_others": 84.8,
+   "difference": -3.3,
+   "ci": [
+    -6.8,
+    0.8
+   ]
+  },
+  "CWE-120": {
+   "strata": 4,
+   "vuldb": 757,
+   "others": 261,
+   "rate_vuldb": 79.9,
+   "rate_others": 79.0,
+   "difference": -0.9,
+   "ci": [
+    -5.8,
+    6.6
    ]
   },
   "CWE-266": {
    "strata": 4,
-   "vuldb": 644,
+   "vuldb": 643,
    "others": 91,
    "rate_vuldb": 6.4,
    "rate_others": 49.9,
    "difference": 43.5,
    "ci": [
-    21.5,
-    56.1
+    17.4,
+    55.6
    ]
   },
-  "CWE-89": {
+  "CWE-78": {
    "strata": 4,
-   "vuldb": 608,
-   "others": 1506,
-   "rate_vuldb": 0.0,
-   "rate_others": 80.5,
-   "difference": 80.5,
+   "vuldb": 577,
+   "others": 1141,
+   "rate_vuldb": 38.0,
+   "rate_others": 65.4,
+   "difference": 27.5,
    "ci": [
-    75.3,
-    84.8
+    18.7,
+    36.6
+   ]
+  },
+  "CWE-434": {
+   "strata": 4,
+   "vuldb": 536,
+   "others": 397,
+   "rate_vuldb": 0.4,
+   "rate_others": 35.8,
+   "difference": 35.4,
+   "ci": [
+    25.7,
+    45.9
    ]
   },
   "CWE-77": {
    "strata": 4,
-   "vuldb": 579,
-   "others": 173,
-   "rate_vuldb": 37.8,
-   "rate_others": 60.1,
-   "difference": 22.2,
+   "vuldb": 527,
+   "others": 147,
+   "rate_vuldb": 20.3,
+   "rate_others": 62.4,
+   "difference": 42.1,
    "ci": [
-    10.7,
-    35.7
+    25.8,
+    63.8
    ]
   },
   "CWE-22": {
    "strata": 4,
-   "vuldb": 526,
-   "others": 1374,
-   "rate_vuldb": 1.5,
-   "rate_others": 53.7,
-   "difference": 52.2,
+   "vuldb": 523,
+   "others": 1375,
+   "rate_vuldb": 1.3,
+   "rate_others": 53.4,
+   "difference": 52.1,
    "ci": [
-    48.3,
-    55.8
-   ]
-  },
-  "CWE-284": {
-   "strata": 4,
-   "vuldb": 458,
-   "others": 354,
-   "rate_vuldb": 0.4,
-   "rate_others": 38.3,
-   "difference": 37.9,
-   "ci": [
-    29.8,
-    46.5
+    47.5,
+    55.5
    ]
   },
   "CWE-918": {
    "strata": 3,
    "vuldb": 356,
-   "others": 727,
+   "others": 767,
    "rate_vuldb": 0.0,
-   "rate_others": 36.9,
-   "difference": 36.9,
+   "rate_others": 36.8,
+   "difference": 36.8,
    "ci": [
-    32.4,
-    41.3
-   ]
-  },
-  "CWE-404": {
-   "strata": 3,
-   "vuldb": 330,
-   "others": 24,
-   "rate_vuldb": 8.2,
-   "rate_others": 40.8,
-   "difference": 32.6,
-   "ci": [
-    8.3,
-    62.0
-   ]
-  },
-  "CWE-287": {
-   "strata": 4,
-   "vuldb": 301,
-   "others": 344,
-   "rate_vuldb": 8.3,
-   "rate_others": 65.2,
-   "difference": 56.9,
-   "ci": [
-    48.8,
-    65.8
+    32.7,
+    41.2
    ]
   },
   "CWE-200": {
    "strata": 3,
-   "vuldb": 239,
-   "others": 591,
+   "vuldb": 211,
+   "others": 493,
    "rate_vuldb": 0.0,
    "rate_others": 38.3,
    "difference": 38.3,
    "ci": [
-    34.0,
-    42.7
+    32.9,
+    44.0
    ]
   },
-  "CWE-285": {
+  "CWE-404": {
    "strata": 2,
-   "vuldb": 172,
-   "others": 122,
-   "rate_vuldb": 0.0,
+   "vuldb": 188,
+   "others": 21,
+   "rate_vuldb": 6.9,
    "rate_others": 46.2,
-   "difference": 46.2,
+   "difference": 39.2,
    "ci": [
-    37.8,
-    55.5
+    15.4,
+    63.3
    ]
   },
-  "CWE-20": {
-   "strata": 3,
-   "vuldb": 145,
-   "others": 616,
-   "rate_vuldb": 2.1,
-   "rate_others": 38.5,
-   "difference": 36.5,
+  "CWE-94": {
+   "strata": 4,
+   "vuldb": 162,
+   "others": 446,
+   "rate_vuldb": 1.9,
+   "rate_others": 33.1,
+   "difference": 31.2,
    "ci": [
-    32.0,
-    43.0
+    19.3,
+    43.5
+   ]
+  },
+  "CWE-122": {
+   "strata": 4,
+   "vuldb": 153,
+   "others": 323,
+   "rate_vuldb": 9.2,
+   "rate_others": 42.0,
+   "difference": 32.9,
+   "ci": [
+    23.3,
+    42.0
+   ]
+  },
+  "CWE-306": {
+   "strata": 4,
+   "vuldb": 153,
+   "others": 916,
+   "rate_vuldb": 8.5,
+   "rate_others": 63.4,
+   "difference": 54.9,
+   "ci": [
+    49.0,
+    60.8
    ]
   },
   "CWE-352": {
    "strata": 3,
    "vuldb": 147,
-   "others": 425,
+   "others": 432,
    "rate_vuldb": 0.0,
    "rate_others": 22.4,
    "difference": 22.4,
    "ci": [
-    17.5,
-    28.4
+    17.7,
+    28.0
    ]
   },
-  "CWE-400": {
+  "CWE-502": {
+   "strata": 3,
+   "vuldb": 138,
+   "others": 252,
+   "rate_vuldb": 1.4,
+   "rate_others": 40.3,
+   "difference": 38.8,
+   "ci": [
+    25.3,
+    52.1
+   ]
+  },
+  "CWE-639": {
    "strata": 2,
-   "vuldb": 93,
-   "others": 422,
-   "rate_vuldb": 1.1,
-   "rate_others": 58.1,
-   "difference": 57.1,
-   "ci": [
-    49.8,
-    63.3
-   ]
-  },
-  "CWE-120": {
-   "strata": 3,
-   "vuldb": 90,
-   "others": 250,
-   "rate_vuldb": 93.3,
-   "rate_others": 86.6,
-   "difference": -6.7,
-   "ci": [
-    -12.2,
-    -1.3
-   ]
-  },
-  "CWE-434": {
-   "strata": 3,
-   "vuldb": 88,
-   "others": 203,
+   "vuldb": 138,
+   "others": 863,
    "rate_vuldb": 0.0,
-   "rate_others": 33.7,
-   "difference": 33.7,
+   "rate_others": 40.8,
+   "difference": 40.8,
    "ci": [
-    22.2,
-    45.4
+    35.9,
+    46.2
+   ]
+  },
+  "CWE-476": {
+   "strata": 4,
+   "vuldb": 139,
+   "others": 363,
+   "rate_vuldb": 12.2,
+   "rate_others": 31.8,
+   "difference": 19.5,
+   "ci": [
+    6.9,
+    30.0
+   ]
+  },
+  "CWE-125": {
+   "strata": 3,
+   "vuldb": 120,
+   "others": 715,
+   "rate_vuldb": 0.8,
+   "rate_others": 25.5,
+   "difference": 24.6,
+   "ci": [
+    18.3,
+    30.7
+   ]
+  },
+  "CWE-287": {
+   "strata": 4,
+   "vuldb": 121,
+   "others": 312,
+   "rate_vuldb": 9.1,
+   "rate_others": 64.6,
+   "difference": 55.5,
+   "ci": [
+    46.7,
+    64.8
+   ]
+  },
+  "CWE-259": {
+   "strata": 4,
+   "vuldb": 83,
+   "others": 20,
+   "rate_vuldb": 26.5,
+   "rate_others": 48.2,
+   "difference": 21.7,
+   "ci": [
+    7.3,
+    54.2
+   ]
+  },
+  "CWE-119": {
+   "strata": 4,
+   "vuldb": 82,
+   "others": 67,
+   "rate_vuldb": 9.8,
+   "rate_others": 44.4,
+   "difference": 34.6,
+   "ci": [
+    11.1,
+    52.8
    ]
   },
   "CWE-862": {
    "strata": 3,
    "vuldb": 70,
-   "others": 1156,
+   "others": 1168,
    "rate_vuldb": 1.4,
-   "rate_others": 40.2,
-   "difference": 38.8,
+   "rate_others": 39.9,
+   "difference": 38.5,
    "ci": [
-    33.0,
-    45.1
+    32.5,
+    43.9
    ]
   },
-  "CWE-259": {
-   "strata": 4,
-   "vuldb": 67,
-   "others": 20,
-   "rate_vuldb": 28.4,
-   "rate_others": 51.9,
-   "difference": 23.6,
+  "CWE-416": {
+   "strata": 3,
+   "vuldb": 62,
+   "others": 269,
+   "rate_vuldb": 0.0,
+   "rate_others": 30.6,
+   "difference": 30.6,
    "ci": [
-    7.9,
-    52.9
+    21.7,
+    40.7
    ]
   },
   "CWE-601": {
    "strata": 2,
    "vuldb": 59,
-   "others": 221,
+   "others": 224,
    "rate_vuldb": 0.0,
-   "rate_others": 7.4,
-   "difference": 7.4,
+   "rate_others": 8.3,
+   "difference": 8.3,
    "ci": [
-    3.8,
-    12.0
+    5.0,
+    12.9
+   ]
+  },
+  "CWE-400": {
+   "strata": 2,
+   "vuldb": 58,
+   "others": 312,
+   "rate_vuldb": 1.7,
+   "rate_others": 56.3,
+   "difference": 54.6,
+   "ci": [
+    47.2,
+    62.0
+   ]
+  },
+  "CWE-321": {
+   "strata": 2,
+   "vuldb": 50,
+   "others": 70,
+   "rate_vuldb": 0.0,
+   "rate_others": 44.4,
+   "difference": 44.4,
+   "ci": [
+    29.5,
+    56.7
    ]
   },
   "CWE-617": {
    "strata": 2,
    "vuldb": 41,
-   "others": 119,
+   "others": 123,
    "rate_vuldb": 0.0,
-   "rate_others": 74.1,
-   "difference": 74.1,
+   "rate_others": 73.7,
+   "difference": 73.7,
    "ci": [
-    58.5,
-    85.9
+    60.2,
+    86.8
    ]
   },
-  "CWE-345": {
-   "strata": 4,
-   "vuldb": 39,
-   "others": 135,
-   "rate_vuldb": 28.2,
-   "rate_others": 63.6,
-   "difference": 35.4,
-   "ci": [
-    20.4,
-    50.8
-   ]
-  },
-  "CWE-121": {
+  "CWE-190": {
    "strata": 3,
-   "vuldb": 38,
-   "others": 445,
-   "rate_vuldb": 97.4,
-   "rate_others": 84.8,
-   "difference": -12.6,
+   "vuldb": 40,
+   "others": 197,
+   "rate_vuldb": 7.5,
+   "rate_others": 44.1,
+   "difference": 36.6,
    "ci": [
-    -24.0,
-    -2.3
+    21.7,
+    53.1
+   ]
+  },
+  "CWE-787": {
+   "strata": 4,
+   "vuldb": 40,
+   "others": 631,
+   "rate_vuldb": 25.0,
+   "rate_others": 51.5,
+   "difference": 26.5,
+   "ci": [
+    16.3,
+    35.5
    ]
   },
   "CWE-426": {
    "strata": 2,
    "vuldb": 37,
-   "others": 68,
+   "others": 69,
    "rate_vuldb": 86.5,
-   "rate_others": 75.1,
-   "difference": -11.4,
+   "rate_others": 74.1,
+   "difference": -12.3,
    "ci": [
-    -24.7,
-    4.9
+    -26.5,
+    2.0
    ]
   },
-  "CWE-362": {
-   "strata": 2,
-   "vuldb": 35,
-   "others": 84,
-   "rate_vuldb": 0.0,
-   "rate_others": 30.5,
-   "difference": 30.5,
+  "CWE-74": {
+   "strata": 4,
+   "vuldb": 37,
+   "others": 80,
+   "rate_vuldb": 2.7,
+   "rate_others": 33.2,
+   "difference": 30.4,
    "ci": [
-    19.4,
-    41.4
-   ]
-  },
-  "CWE-78": {
-   "strata": 3,
-   "vuldb": 35,
-   "others": 800,
-   "rate_vuldb": 0.0,
-   "rate_others": 57.3,
-   "difference": 57.3,
-   "ci": [
-    41.1,
-    70.5
+    17.5,
+    44.6
    ]
   },
   "CWE-1333": {
@@ -428,8 +608,8 @@
    "rate_others": 53.3,
    "difference": 53.3,
    "ci": [
-    39.7,
-    66.7
+    40.7,
+    67.5
    ]
   },
   "CWE-307": {
@@ -440,56 +620,56 @@
    "rate_others": 30.2,
    "difference": 30.2,
    "ci": [
-    18.5,
-    44.1
+    16.2,
+    43.0
    ]
   },
-  "CWE-327": {
-   "strata": 1,
+  "CWE-362": {
+   "strata": 2,
    "vuldb": 28,
-   "others": 29,
+   "others": 79,
    "rate_vuldb": 0.0,
-   "rate_others": 37.9,
-   "difference": 37.9,
+   "rate_others": 29.4,
+   "difference": 29.4,
    "ci": [
-    18.0,
-    64.5
+    18.3,
+    41.7
    ]
   },
   "CWE-1321": {
    "strata": 2,
    "vuldb": 26,
-   "others": 81,
+   "others": 82,
    "rate_vuldb": 0.0,
-   "rate_others": 41.6,
-   "difference": 41.6,
+   "rate_others": 42.0,
+   "difference": 42.0,
    "ci": [
-    29.5,
+    28.2,
     54.1
    ]
   },
   "CWE-640": {
    "strata": 3,
    "vuldb": 26,
-   "others": 33,
+   "others": 34,
    "rate_vuldb": 3.8,
    "rate_others": 75.0,
    "difference": 71.2,
    "ci": [
-    45.3,
-    94.7
+    46.9,
+    96.1
    ]
   },
-  "CWE-73": {
-   "strata": 3,
+  "CWE-863": {
+   "strata": 2,
    "vuldb": 24,
-   "others": 166,
-   "rate_vuldb": 4.2,
-   "rate_others": 64.3,
-   "difference": 60.2,
+   "others": 689,
+   "rate_vuldb": 0.0,
+   "rate_others": 38.1,
+   "difference": 38.1,
    "ci": [
-    48.4,
-    70.7
+    33.7,
+    42.3
    ]
   },
   "CWE-1336": {
@@ -500,8 +680,44 @@
    "rate_others": 41.2,
    "difference": 41.2,
    "ci": [
-    23.3,
-    67.6
+    18.5,
+    64.7
+   ]
+  },
+  "CWE-73": {
+   "strata": 3,
+   "vuldb": 23,
+   "others": 180,
+   "rate_vuldb": 4.3,
+   "rate_others": 63.8,
+   "difference": 59.5,
+   "ci": [
+    47.2,
+    70.3
+   ]
+  },
+  "CWE-611": {
+   "strata": 2,
+   "vuldb": 21,
+   "others": 89,
+   "rate_vuldb": 0.0,
+   "rate_others": 48.7,
+   "difference": 48.7,
+   "ci": [
+    33.9,
+    64.6
+   ]
+  },
+  "CWE-770": {
+   "strata": 2,
+   "vuldb": 21,
+   "others": 621,
+   "rate_vuldb": 0.0,
+   "rate_others": 56.5,
+   "difference": 56.5,
+   "ci": [
+    47.6,
+    63.6
    ]
   },
   "CWE-1392": {
@@ -512,36 +728,24 @@
    "rate_others": 68.9,
    "difference": 43.9,
    "ci": [
-    18.7,
-    65.3
-   ]
-  },
-  "CWE-94": {
-   "strata": 2,
-   "vuldb": 20,
-   "others": 47,
-   "rate_vuldb": 0.0,
-   "rate_others": 28.3,
-   "difference": 28.3,
-   "ci": [
-    14.3,
-    44.5
+    22.3,
+    69.9
    ]
   }
  },
  "H7": {
   "cnas": 45,
-  "records": 28832,
-  "sd": 10.9,
+  "records": 28825,
+  "sd": 11.0,
   "sd_null": 2.9,
-  "sd_excess": 10.5,
+  "sd_excess": 10.6,
   "p": 0.001
  },
  "H7_shifts": [
   [
    "secure@intel.com",
-   629,
-   -35.2
+   630,
+   -34.9
   ],
   [
    "mobile.security@samsung.com",
@@ -551,12 +755,12 @@
   [
    "c4f26cc8-17ff-4c99-b5e2-38fc1793eacc",
    177,
-   -20.1
+   -19.9
   ],
   [
    "facts@wolfssl.com",
    105,
-   -19.0
+   -18.9
   ],
   [
    "security@liferay.com",
@@ -566,47 +770,47 @@
   [
    "ff5b8ace-8b95-4078-9743-eac1ca5451de",
    129,
-   -16.7
+   -16.8
+  ],
+  [
+   "security@qnapsecurity.com.tw",
+   345,
+   -13.2
   ],
   [
    "psirt@amd.com",
    141,
-   -12.6
-  ],
-  [
-   "security@qnapsecurity.com.tw",
-   346,
-   -12.2
+   -12.4
   ],
   [
    "9119a7d8-5eab-497f-8521-727c672e3725",
-   207,
+   206,
    -7.8
   ],
   [
    "cvd@cert.pl",
-   573,
+   575,
    -7.4
   ],
   [
    "psirt@lenovo.com",
    116,
-   -7.3
+   -7.4
   ],
   [
    "vultures@jpcert.or.jp",
    497,
-   -6.6
+   -6.7
+  ],
+  [
+   "cve-coordination@google.com",
+   119,
+   -4.7
   ],
   [
    "54bf65a7-a193-42d2-b1ba-8e150d3c35e1",
    103,
-   -5.2
-  ],
-  [
-   "5a6e4751-2f3f-4070-9419-94fb35b644e8",
-   313,
-   -4.7
+   -4.6
   ],
   [
    "psirt@paloaltonetworks.com",
@@ -614,24 +818,29 @@
    -4.6
   ],
   [
-   "cve-coordination@google.com",
-   119,
-   -4.2
-  ],
-  [
-   "cybersecurity@se.com",
-   107,
-   -4.1
-  ],
-  [
    "prodsec@nozominetworks.com",
    112,
    -4.0
   ],
   [
+   "cybersecurity@se.com",
+   107,
+   -3.9
+  ],
+  [
+   "5a6e4751-2f3f-4070-9419-94fb35b644e8",
+   313,
+   -3.5
+  ],
+  [
    "f4fb688c-4412-4426-b4b8-421ecf27b14a",
-   104,
-   -3.7
+   105,
+   -3.5
+  ],
+  [
+   "ff89ba41-3aa1-4d27-914a-91399e9639e5",
+   262,
+   -3.5
   ],
   [
    "6b3ad84c-e1a6-4bf7-a703-f496b71e49db",
@@ -639,19 +848,9 @@
    -3.2
   ],
   [
-   "ff89ba41-3aa1-4d27-914a-91399e9639e5",
-   261,
-   -3.2
-  ],
-  [
    "meissner@suse.de",
    96,
-   -3.0
-  ],
-  [
-   "security@joomla.org",
-   392,
-   -1.7
+   -3.2
   ],
   [
    "sirt@brocade.com",
@@ -659,9 +858,14 @@
    -1.7
   ],
   [
+   "security@joomla.org",
+   392,
+   -1.6
+  ],
+  [
    "f23511db-6c3e-4e32-a477-6aa17d310630",
    223,
-   -1.4
+   -0.6
   ],
   [
    "help@fluidattacks.com",
@@ -669,44 +873,44 @@
    -0.2
   ],
   [
-   "productcert@siemens.com",
-   622,
-   -0.1
+   "security-advisories@github.com",
+   5748,
+   -0.2
   ],
   [
-   "security-advisories@github.com",
-   5763,
-   0.1
+   "productcert@siemens.com",
+   622,
+   -0.0
   ],
   [
    "security@apache.org",
    339,
-   1.4
+   1.3
   ],
   [
    "cve-coordination@incibe.es",
    672,
-   1.9
-  ],
-  [
-   "vulnerability@ncsc.ch",
-   157,
-   1.9
+   2.0
   ],
   [
    "cve@mitre.org",
    97,
-   2.4
+   2.3
   ],
   [
    "disclosure@vulncheck.com",
-   11979,
+   11985,
    2.5
+  ],
+  [
+   "vulnerability@ncsc.ch",
+   157,
+   2.8
   ],
   [
    "twcert@cert.org.tw",
    285,
-   2.8
+   2.9
   ],
   [
    "psirt@arista.com",
@@ -714,39 +918,39 @@
    4.3
   ],
   [
-   "emo@eclipse.org",
-   242,
-   4.9
-  ],
-  [
    "ics-cert@hq.dhs.gov",
-   944,
+   945,
    5.0
   ],
   [
+   "emo@eclipse.org",
+   241,
+   5.3
+  ],
+  [
    "5d1c2695-1a31-4499-88ae-e847036fd7e3",
-   152,
-   6.0
+   151,
+   6.7
   ],
   [
    "cybersecurity@ch.abb.com",
-   150,
-   8.0
+   149,
+   7.8
   ],
   [
    "cna@mongodb.com",
    319,
-   8.4
+   8.2
   ],
   [
    "f5sirt@f5.com",
    206,
-   10.9
+   10.8
   ],
   [
    "info@cert.vde.com",
    139,
-   11.1
+   11.0
   ],
   [
    "vdisclose@cert-in.org.in",
@@ -756,12 +960,20 @@
   [
    "PSIRT@rockwellautomation.com",
    184,
-   20.2
+   20.5
   ],
   [
    "sirt@juniper.net",
-   413,
-   23.1
+   414,
+   23.2
   ]
- ]
+ ],
+ "H7 same-day copies collapsed": {
+  "cnas": 32,
+  "records": 19508,
+  "sd": 10.5,
+  "sd_null": 2.9,
+  "sd_excess": 10.1,
+  "p": 0.001
+ }
 }

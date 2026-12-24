@@ -14,6 +14,6 @@ def d(rows, key, f):
         if k: (a if C.vd(r) else b)[k].append(f(r))
     K = [k for k in a if k in b]; n = sum(len(a[k]) for k in K); return round(sum(len(a[k]) * (np.mean(b[k]) - np.mean(a[k])) for k in K) / n, 2)
 key4 = lambda r: (C.w(r), C.s(r)["technicalImpact"], C.s(r)["automatable"]) if "technicalImpact" in C.s(r) and "automatable" in C.s(r) else None
-A = [r for r in R if C.w(r) in C.ok]
+A = [r for r in C.M if C.w(r) in C.ok]
 for nm, rows, k in (("H4", A, key4), ("H5", R, C.prod), ("H6", R, C.nvd)):
     print(nm, "ecart de score (points CVSS)", d(rows, k, lambda r: S[r["label_vector"]]), "| High si seuil 6.5:", round(100 * d(rows, k, lambda r: S[r["label_vector"]] >= 6.5)), "| impact VC,VI ou VA High:", round(100 * d(rows, k, lambda r: any(m + ":H" in r["label_vector"] for m in ("VC", "VI", "VA")))))

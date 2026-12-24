@@ -1,4 +1,4 @@
-H4 (33.6, 90, 10548)
+H4 (27.8, 118, 6221)
 H5 (56.2, 286, 1185)
 H6 (63.8, 121, 6935)
 meme CVE, v3.1 VulDB 6980 High+ CNA 34.1% | High+ NVD 75.4% | CNA plus bas 95.5% | plus haut 1.2% | egal 3.2% | ecart median -2.5

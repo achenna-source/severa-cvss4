@@ -2,7 +2,7 @@
 Usage: python transfer_analysis.py tfidf|deberta. Writes results/transfer_<model>.json."""
 import collections, glob, json, os, re, sys
 import numpy as np
-from common import NAMES, ROOT, ScoreTable, load_rows
+from common import NAMES, ROOT, ScoreTable, load_rows, weakness
 
 model = sys.argv[1]; G = ["VulDB", "VulnCheck", "GitHub", "Other"]; SRC = G + ["Mixture"]
 T = ScoreTable(); rows = load_rows(); train = [r for r in rows if r["split2"] == "train"]; test = [r for r in rows if r["split2"] == "test"]
@@ -50,7 +50,7 @@ def losses(q, use, mask=None, n_boot=2000):
 
 R["loss_band"] = losses("band", [0, 1, 2, 3]); R["loss_exact"] = losses("exact", [0, 1, 2, 3])
 R["loss_band_without_VulDB"] = losses("band", [1, 2, 3]); R["loss_exact_without_VulDB"] = losses("exact", [1, 2, 3])
-first = lambda r: (r["cwe_input"] or ["none"])[0]
+first = lambda r: weakness(r["cwe_input"]) or "none"
 C = {n: collections.Counter(first(r) for r in train if r["prov"] == n) for n in G}
 R["shared_cwes"] = sorted(c for c in C["VulDB"] if all(C[n][c] >= 20 for n in G) and c != "none")
 sh = np.array([first(r) in R["shared_cwes"] for r in test]); R["loss_band_shared_CWE"] = losses("band", [0, 1, 2, 3], sh)
