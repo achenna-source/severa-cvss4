@@ -58,3 +58,28 @@ This file records the protocol as it was written before the experiments, and eve
 - **A4 (2026-11-22, after the first reading of the test split).** Correction of the scoring function's rounding. The Red Hat `cvss` 3.6 library adds an epsilon before rounding to one decimal and disagrees with FIRST's calculator validation set (`FIRSTdotorg/cvss-resources`, `vectorFiles/reference-scores`) on 46 of its 10,000 base-only vectors (always +0.1). With the rounding of FIRST's calculator, `Math.round(x * 10) / 10` on the raw double, all 41,270 scored vectors of the set agree. The score table of the 104,976 base vectors was recomputed: 522 scores change by 0.1 and no band changes. All results were recomputed with the corrected table; no other choice changed.
 - **Additional and post hoc analyses (2026-11-22).** Requested by an internal review and labelled as such in the paper: practitioner baselines (v3.1 band read directly; B3 where a v3.1 vector exists, the model elsewhere), additional ablation rows (K2 with Bayes decision; recalibration with Bayes decision; joint MAP), Clopper-Pearson intervals for realised selective errors, realised errors per (month, group) cell, CNA-level sign-flip permutation tests, a severity-cue audit of descriptions, the explanation-facility check, and a per-group calibration split by availability of a v3.1 vector.
 - **Measurement of the standard in use (2026-12-23, after the test split was read).** Section 3.1 of the paper (`code/standard_in_use.py`) compares the published `baseScore` with the recomputed CVSS-B score, and measures the sensitivity of the score and the rounding of the `cvss` library. The measurements are descriptive, use no prediction, and changed no result.
+
+## Addendum of 2026-12-24: empirical study across scoring authorities (written before the analyses it describes)
+
+Status. The study questions below were formulated after the prediction results of this repository were known and after a first exploratory look, on the same day, at the data. What had been seen: the monthly use of Exploit Maturity by VulDB in 2025; the number of base vectors published in more than one band; an unmatched comparison of within-CNA and between-CNA agreement at equal v3.1 vector; and a one-draw TF-IDF transfer matrix evaluated on the **calibration** split. The transfer matrix had not been computed on the test split. RQ1 and RQ2 are therefore exploratory and descriptive; RQ3 is confirmatory on the test split, which had been read before for other questions.
+
+### RQ1. What does the published v4.0 score contain?
+Monthly share of records with Exploit Maturity set, per provenance group; share of records whose published band differs from the CVSS-B band; probability that two records with the same base vector were published in different bands.
+
+### RQ2. Do CNAs apply v4.0 in the same way?
+- Population: records with a CNA v3.1 vector. Stratum: identical v3.1 vector.
+- For a stratum and a pair of CNAs with at least 5 records each: within = mean of the two within-CNA probabilities that two records carry the same v4.0 base vector; between = the same probability across the two CNAs; excess = within - between. Strata are averaged within a pair, then pairs are averaged with equal weight. The same is done for the severity band and for each metric.
+- The expected excess is never negative, so significance is tested by permuting CNA labels inside strata (1,000 permutations), and the size is reported with an interval from a bootstrap over CNAs (2,000 resamples).
+- Primary set: all CNAs except VulDB. Sensitivity: all CNAs; without VulDB and VulnCheck; strata defined by v3.1 vector and CWE; identical records of one CNA on one day collapsed to one.
+- **H2**: on the primary set, the excess for the exact vector is at least 5 points and its permutation p-value is below 0.05.
+
+### RQ3. Does a model trained on some sources hold for others?
+- Training sources: VulDB, VulnCheck, GitHub, other CNAs, and an equal mixture (500 records each); 2,000 records per source, drawn from the training split. Inputs: description and CWE only, because GitHub labels carry no v3.1 vector. Target sources: the four groups in the test split.
+- Models: TF-IDF with logistic regression (word 1-2 and character 3-5 n-grams, C = 4), 10 draws; DeBERTa-v3-base, 10 epochs, batch 16, learning rate 3e-5, 3 seeds, which use the same draws as TF-IDF draws 1 to 3. Decoding: most probable value of each metric. Primary measure: band accuracy. Secondary: exact vector, score error, per-metric accuracy.
+- Transfer loss of a target: in-source accuracy minus the mean accuracy of the three models trained on another source. Overall loss: mean over the four targets. Intervals: bootstrap of test records clustered by publication day within each target (2,000 resamples), on accuracies averaged over draws or seeds.
+- References: majority band of the target in the training split; majority vector of the target in the training split.
+- Sensitivity: without VulDB as source and target; test records whose first CWE occurs at least 20 times in every source's training pool.
+- **H3**: with DeBERTa-v3, the overall transfer loss is at least 5 points and its interval excludes zero.
+
+### Stopping rule
+If H2 or H3 is not supported, the result is reported to the author as such and the angle of the article is reconsidered before any writing.
