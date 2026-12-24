@@ -1,0 +1,8 @@
+LLL sans privilege: v4.0 6.9 | v3.1 7.3
+VulDB score 6.9: 28.5% | 6.5 a 6.9: 28.7% | mediane 5.3
+Other score 6.9: 8.5% | 6.5 a 6.9: 11.4% | mediane 7.1
+GitHub score 6.9: 11.5% | 6.5 a 6.9: 12.8% | mediane 7.1
+VulnCheck score 6.9: 9.2% | 6.5 a 6.9: 11.9% | mediane 7.1
+H4 ecart de score (points CVSS) 0.47 | High si seuil 6.5: 13 | impact VC,VI ou VA High: 42
+H5 ecart de score (points CVSS) 1.63 | High si seuil 6.5: 39 | impact VC,VI ou VA High: 62
+H6 ecart de score (points CVSS) 1.79 | High si seuil 6.5: 38 | impact VC,VI ou VA High: 69

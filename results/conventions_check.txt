@@ -1,0 +1,8 @@
+H4 (33.6, 90, 10548)
+H5 (56.2, 286, 1185)
+H6 (63.8, 121, 6935)
+meme CVE, v3.1 VulDB 6980 High+ CNA 34.1% | High+ NVD 75.4% | CNA plus bas 95.5% | plus haut 1.2% | egal 3.2% | ecart median -2.5
+meme CVE, v3.1 Other 783 High+ CNA 51.6% | High+ NVD 62.2% | CNA plus bas 46.9% | plus haut 22.9% | egal 30.3% | ecart median 0.0
+meme CVE, v3.1 VulnCheck 975 High+ CNA 42.9% | High+ NVD 51.5% | CNA plus bas 43.6% | plus haut 32.4% | egal 24.0% | ecart median 0.0
+part avec avis NVD v3.1 par an {('GitHub', '2023'): 100, ('GitHub', '2024'): 58, ('GitHub', '2025'): 66, ('GitHub', '2026'): 54, ('Other', '2023'): 90, ('Other', '2024'): 54, ('Other', '2025'): 38, ('Other', '2026'): 26, ('VulDB', '2023'): 100, ('VulDB', '2024'): 94, ('VulDB', '2025'): 74, ('VulDB', '2026'): 14, ('VulnCheck', '2023'): 100, ('VulnCheck', '2025'): 50, ('VulnCheck', '2026'): 10}
+{'2026-01': 52, '2026-02': 58, '2026-03': 60, '2026-04': 36, '2026-05': 29, '2026-06': 25, '2026-07': 23, '2026-08': 12, '2026-09': 10, '2026-10': 6, '2026-11': 1}
