@@ -1,6 +1,6 @@
-"""Section 3.1 of the paper: three properties of CVSS v4.0 in use.
+"""Three properties of CVSS v4.0 in use.
 1. Sensitivity of the score to one metric, over all 104,976 base vectors.
-2. Value of the NVD field baseScore against the CVSS-B score of the same base metrics (Table 1).
+2. Value of the NVD field baseScore against the CVSS-B score of the same base metrics (Section 4.1 of the paper).
 3. Rounding of the Red Hat cvss library against FIRST's validation set (optional: --reference reference-scores.txt,
    from FIRSTdotorg/cvss-resources).
 Writes results/standard_in_use.json."""

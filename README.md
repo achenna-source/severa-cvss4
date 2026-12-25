@@ -49,7 +49,7 @@ python revision_analyses.py --npz_dir ../kaggle_out/qwen7_s1/qwen7_s1 --name qwe
 python deploy.py --npz_dir ../kaggle_out/deberta/deberta_s1 --name deberta_s1
 python eval_b4.py --b4 ../kaggle_out/b4/b4/b4_predictions.jsonl --systems tfidf=results/tfidf_FINAL_arrays.npz deberta_s1=results/deberta_s1_FINAL_arrays.npz qwen7_s1=results/qwen7_s1_FINAL_arrays.npz --out results/b4_comparison.json
 python make_tables.py
-python standard_in_use.py                                 # Section 3.1 and Table 1
+python standard_in_use.py                                 # published baseScore against CVSS-B (Section 4.1)
 ```
 
 The empirical study of scoring sources:
